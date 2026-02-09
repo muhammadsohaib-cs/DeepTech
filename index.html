@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DEEPTECH 2026 | Pakistan's First Scientific Ecosystem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@100..900&family=Syncopate:wght@400;700&family=Montserrat:wght@700;800&family=Michroma&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+              impact: ['Archivo Black', 'sans-serif'],
+              syncopate: ['Syncopate', 'sans-serif'],
+              montserrat: ['Montserrat', 'sans-serif'],
+              michroma: ['Michroma', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            },
+            colors: {
+              black: '#000000',
+              brand: {
+                blue: '#0055FF',
+                cyan: '#00F2FF',
+                purple: '#9D00FF',
+                silver: '#E2E8F0',
+              }
+            },
+            animation: {
+              'ticker': 'ticker 30s linear infinite',
+              'scanline': 'scanline 8s linear infinite',
+              'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 20s linear infinite',
+              'border-trace': 'border-trace 4s linear infinite',
+              'scan-v': 'scanV 4s linear infinite',
+              'binary-rain': 'binaryRain 20s linear infinite',
+              'laser-sweep': 'laserSweep 4s ease-in-out infinite',
+            },
+            keyframes: {
+              ticker: {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+              scanline: {
+                '0%': { transform: 'translateY(-100%)' },
+                '100%': { transform: 'translateY(100%)' },
+              },
+              scanV: {
+                '0%': { transform: 'translateY(-100%)' },
+                '100%': { transform: 'translateY(100%)' },
+              },
+              float: {
+                '0%': { transform: 'translateY(0) translateX(0)', opacity: 0 },
+                '10%': { opacity: 0.3 },
+                '90%': { opacity: 0.3 },
+                '100%': { transform: 'translateY(-100vh) translateX(50px)', opacity: 0 },
+              },
+              binaryRain: {
+                '0%': { transform: 'translateY(-100%)' },
+                '100%': { transform: 'translateY(100%)' },
+              },
+              laserSweep: {
+                '0%': { top: '0%' },
+                '100%': { top: '100%' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #000000;
+        color: #E2E8F0;
+        margin: 0;
+        overflow-x: hidden;
+      }
+      html {
+        scroll-behavior: smooth !important;
+      }
+      section, [id] {
+        scroll-margin-top: 120px;
+      }
+      #community-section {
+        scroll-margin-top: 0px;
+      }
+      .blue-neon-glow {
+        color: #0055FF;
+        text-shadow: 0 0 20px rgba(0, 85, 255, 0.7), 0 0 40px rgba(0, 85, 255, 0.3);
+      }
+      .silver-gradient-text {
+        background: linear-gradient(180deg, #FFFFFF 0%, #94a3b8 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .grid-bg {
+        background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                          linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        background-size: 50px 50px;
+      }
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: #000; }
+      ::-webkit-scrollbar-thumb { background: #0055FF; border-radius: 10px; }
+
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+      .particle {
+        position: absolute;
+        background: white;
+        border-radius: 50%;
+        pointer-events: none;
+      }
+      
+      .clipping-fix {
+        overflow: visible !important;
+        line-height: 1.5;
+        padding-bottom: 2rem;
+        width: max-content;
+      }
+
+      .michroma-glow {
+        text-shadow: 0 0 30px rgba(0, 242, 255, 0.2);
+      }
+
+      .laser-reveal {
+        position: relative;
+        display: inline-block;
+      }
+      
+      .laser-line {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background: linear-gradient(to right, transparent, #00F2FF, transparent);
+        box-shadow: 0 0 15px #00F2FF;
+        z-index: 10;
+        pointer-events: none;
+      }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom": "https://esm.sh/react-dom@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "framer-motion": "https://esm.sh/framer-motion@^11.18.2",
+    "lucide-react": "https://esm.sh/lucide-react@^0.474.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
